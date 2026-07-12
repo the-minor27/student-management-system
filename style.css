@@ -1,0 +1,66 @@
+body {
+    background-color: #b1bda9;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    color: #555;
+}
+
+.hero-section {
+    display: flex;
+    width: 100%;
+}
+
+form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 1px 30px;
+    margin-top: 30px;
+}
+
+form input {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+table {
+    width: 50%;
+    align-self: flex-start;
+    justify-content: center;
+    border-collapse: collapse;
+    margin: 30px;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+.btn-div button {
+    padding: 8px 18px;
+
+    border: 1px solid #F8FBFF;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.update-btn {
+    padding: 8px 18px;
+    background-color: #87d787;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
